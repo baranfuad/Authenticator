@@ -1,0 +1,23 @@
+# Build
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatamodeld
+
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+*.xcodeproj/project.xcworkspace/Contents.xcworkspacedata
+
+# OS
+.DS_Store
+*.log
+
+# Auth specific
+log/
+*.keychain
