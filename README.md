@@ -9,7 +9,15 @@
 A native, free, menu-bar TOTP (2FA) authenticator for macOS. Your one-time codes live one click
 away in the status bar, your secrets stay in the macOS Keychain, and nothing ever leaves your Mac.
 
-<p align="center"><img src="docs/screenshots/about.png" alt="Authenticator About window" width="420"></p>
+<p align="center">
+  <img src="docs/screenshots/codes.png" alt="Codes in the menu bar" width="260">
+  <img src="docs/screenshots/edit.png" alt="Editing an account" width="260">
+</p>
+<p align="center">
+  <img src="docs/screenshots/settings.png" alt="Settings" width="400">
+  <img src="docs/screenshots/about.png" alt="About" width="280">
+</p>
+<p align="center"><sub>Screenshots use demo accounts.</sub></p>
 
 ## Why this exists
 
