@@ -4,9 +4,10 @@ All notable changes to this project are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
-- Preparing the first public release.
 
-## [1.0.0] - core
+## [1.0.0] - 2026-12-06
+First public release.
+
 ### Added
 - Menu-bar (status bar) TOTP authenticator for macOS.
 - QR code import from image files (Vision framework).

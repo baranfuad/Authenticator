@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build (Release)
+        run: |
+          xcodebuild build \
+            -project Authenticator.xcodeproj \
+            -scheme Authenticator \
+            -configuration Release \
+            -destination 'platform=macOS'
+
+      - name: Test
+        run: |
+          xcodebuild test \
+            -project Authenticator.xcodeproj \
+            -scheme AuthenticatorTests \
+            -destination 'platform=macOS'

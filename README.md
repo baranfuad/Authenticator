@@ -1,5 +1,11 @@
 # Authenticator for macOS
 
+[![CI](https://github.com/baranfuad/Authenticator/actions/workflows/ci.yml/badge.svg)](https://github.com/baranfuad/Authenticator/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/baranfuad/Authenticator)](https://github.com/baranfuad/Authenticator/releases/latest)
+![macOS 15+](https://img.shields.io/badge/macOS-15%2B-blue)
+![Swift 6](https://img.shields.io/badge/Swift-6-orange)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.txt)
+
 A native, free, menu-bar TOTP (2FA) authenticator for macOS. Your one-time codes live one click
 away in the status bar, your secrets stay in the macOS Keychain, and nothing ever leaves your Mac.
 
