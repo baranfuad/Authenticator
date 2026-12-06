@@ -9,6 +9,8 @@
 A native, free, menu-bar TOTP (2FA) authenticator for macOS. Your one-time codes live one click
 away in the status bar, your secrets stay in the macOS Keychain, and nothing ever leaves your Mac.
 
+<p align="center"><img src="docs/screenshots/about.png" alt="Authenticator About window" width="420"></p>
+
 ## Why this exists
 
 Most authenticator apps are mobile-first, and the ones that let you **import codes from other
